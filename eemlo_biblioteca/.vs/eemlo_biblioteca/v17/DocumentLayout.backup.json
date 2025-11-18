@@ -1,0 +1,121 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Luiz\\source\\repos\\eemlo_biblioteca\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2192F364-7C90-4256-9549-AB7165A740D3}|eemlo_biblioteca\\eemlo_biblioteca.csproj|c:\\users\\luiz\\source\\repos\\eemlo_biblioteca\\eemlo_biblioteca\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2192F364-7C90-4256-9549-AB7165A740D3}|eemlo_biblioteca\\eemlo_biblioteca.csproj|solutionrelative:eemlo_biblioteca\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2192F364-7C90-4256-9549-AB7165A740D3}|eemlo_biblioteca\\eemlo_biblioteca.csproj|c:\\users\\luiz\\source\\repos\\eemlo_biblioteca\\eemlo_biblioteca\\models\\livrorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2192F364-7C90-4256-9549-AB7165A740D3}|eemlo_biblioteca\\eemlo_biblioteca.csproj|solutionrelative:eemlo_biblioteca\\models\\livrorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2192F364-7C90-4256-9549-AB7165A740D3}|eemlo_biblioteca\\eemlo_biblioteca.csproj|c:\\users\\luiz\\source\\repos\\eemlo_biblioteca\\eemlo_biblioteca\\models\\usuariorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2192F364-7C90-4256-9549-AB7165A740D3}|eemlo_biblioteca\\eemlo_biblioteca.csproj|solutionrelative:eemlo_biblioteca\\models\\usuariorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2192F364-7C90-4256-9549-AB7165A740D3}|eemlo_biblioteca\\eemlo_biblioteca.csproj|c:\\users\\luiz\\source\\repos\\eemlo_biblioteca\\eemlo_biblioteca\\data\\dbmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2192F364-7C90-4256-9549-AB7165A740D3}|eemlo_biblioteca\\eemlo_biblioteca.csproj|solutionrelative:eemlo_biblioteca\\data\\dbmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2192F364-7C90-4256-9549-AB7165A740D3}|eemlo_biblioteca\\eemlo_biblioteca.csproj|c:\\users\\luiz\\source\\repos\\eemlo_biblioteca\\eemlo_biblioteca\\modelos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2192F364-7C90-4256-9549-AB7165A740D3}|eemlo_biblioteca\\eemlo_biblioteca.csproj|solutionrelative:eemlo_biblioteca\\modelos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2192F364-7C90-4256-9549-AB7165A740D3}|eemlo_biblioteca\\eemlo_biblioteca.csproj|c:\\users\\luiz\\source\\repos\\eemlo_biblioteca\\eemlo_biblioteca\\eemlo_biblioteca.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{2192F364-7C90-4256-9549-AB7165A740D3}|eemlo_biblioteca\\eemlo_biblioteca.csproj|solutionrelative:eemlo_biblioteca\\eemlo_biblioteca.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DBManager.cs",
+              "DocumentMoniker": "C:\\Users\\Luiz\\source\\repos\\eemlo_biblioteca\\eemlo_biblioteca\\Data\\DBManager.cs",
+              "RelativeDocumentMoniker": "eemlo_biblioteca\\Data\\DBManager.cs",
+              "ToolTip": "C:\\Users\\Luiz\\source\\repos\\eemlo_biblioteca\\eemlo_biblioteca\\Data\\DBManager.cs",
+              "RelativeToolTip": "eemlo_biblioteca\\Data\\DBManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T22:10:04.485Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UsuarioRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Luiz\\source\\repos\\eemlo_biblioteca\\eemlo_biblioteca\\Models\\UsuarioRepository.cs",
+              "RelativeDocumentMoniker": "eemlo_biblioteca\\Models\\UsuarioRepository.cs",
+              "ToolTip": "C:\\Users\\Luiz\\source\\repos\\eemlo_biblioteca\\eemlo_biblioteca\\Models\\UsuarioRepository.cs",
+              "RelativeToolTip": "eemlo_biblioteca\\Models\\UsuarioRepository.cs",
+              "ViewState": "AgIAAEoAAAAAAAAAAAAYwHEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T22:08:16.148Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LivroRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Luiz\\source\\repos\\eemlo_biblioteca\\eemlo_biblioteca\\Models\\LivroRepository.cs",
+              "RelativeDocumentMoniker": "eemlo_biblioteca\\Models\\LivroRepository.cs",
+              "ToolTip": "C:\\Users\\Luiz\\source\\repos\\eemlo_biblioteca\\eemlo_biblioteca\\Models\\LivroRepository.cs",
+              "RelativeToolTip": "eemlo_biblioteca\\Models\\LivroRepository.cs",
+              "ViewState": "AgIAAF0AAAAAAAAAAAAYwIQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T22:07:30.292Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Modelos.cs",
+              "DocumentMoniker": "C:\\Users\\Luiz\\source\\repos\\eemlo_biblioteca\\eemlo_biblioteca\\Modelos.cs",
+              "RelativeDocumentMoniker": "eemlo_biblioteca\\Modelos.cs",
+              "ToolTip": "C:\\Users\\Luiz\\source\\repos\\eemlo_biblioteca\\eemlo_biblioteca\\Modelos.cs",
+              "RelativeToolTip": "eemlo_biblioteca\\Modelos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T22:07:07.19Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Luiz\\source\\repos\\eemlo_biblioteca\\eemlo_biblioteca\\Program.cs",
+              "RelativeDocumentMoniker": "eemlo_biblioteca\\Program.cs",
+              "ToolTip": "C:\\Users\\Luiz\\source\\repos\\eemlo_biblioteca\\eemlo_biblioteca\\Program.cs",
+              "RelativeToolTip": "eemlo_biblioteca\\Program.cs",
+              "ViewState": "AgIAAPMAAAAAAAAAAAAAAAMBAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T21:44:09.361Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "eemlo_biblioteca.csproj",
+              "DocumentMoniker": "C:\\Users\\Luiz\\source\\repos\\eemlo_biblioteca\\eemlo_biblioteca\\eemlo_biblioteca.csproj",
+              "RelativeDocumentMoniker": "eemlo_biblioteca\\eemlo_biblioteca.csproj",
+              "ToolTip": "C:\\Users\\Luiz\\source\\repos\\eemlo_biblioteca\\eemlo_biblioteca\\eemlo_biblioteca.csproj",
+              "RelativeToolTip": "eemlo_biblioteca\\eemlo_biblioteca.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-18T21:55:19.919Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
